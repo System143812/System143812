@@ -1,4 +1,4 @@
-# Heya, I'm System143812
+# Heya
 
 An aspiring full-stack kiddo <br>
 🧡 Loves art especially pixel ones :)  
