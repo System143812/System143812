@@ -1,6 +1,7 @@
 # Heya
 
 An aspiring full-stack kiddo <br>
+Let's build anything!!!
 🧡 Loves art especially pixel ones :)  
 Based in the Philippines
 
